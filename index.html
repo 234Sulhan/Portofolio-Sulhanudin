@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Muhammad Sulhanudin | Portofolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- AOS Library for Scroll Animations -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; overflow-x: hidden; }
+        .glass { background: rgba(255, 255, 255, 0.95); backdrop-filter: blur(10px); }
+        
+        .wa-float {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background-color: #25d366;
+            color: white;
+            border-radius: 50px;
+            text-align: center;
+            font-size: 30px;
+            box-shadow: 2px 2px 10px rgba(0,0,0,0.2);
+            z-index: 100;
+            width: 60px;
+            height: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s ease;
+        }
+        .wa-float:hover {
+            transform: scale(1.1) rotate(10deg);
+            background-color: #128c7e;
+        }
+
+        /* Custom Hover Effects */
+        .skill-card {
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+        .skill-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1);
+        }
+
+        /* Floating Animation for Profile Image */
+        @keyframes floating {
+            0% { transform: translate(0,  0px); }
+            50%  { transform: translate(0, 15px); }
+            100%   { transform: translate(0, -0px); }   
+        }
+        .floating-img {
+            animation-name: floating;
+            animation-duration: 3s;
+            animation-iteration-count: infinite;
+            animation-timing-function: ease-in-out;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900 leading-relaxed">
+
+    <!-- Tombol WhatsApp Melayang -->
+    <a href="https://wa.me/6285770922875?text=Halo%20Sulhanudin,%20saya%20tertarik%20dengan%20profil%20Anda%20di%20portofolio." class="wa-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Header / Navigasi -->
+    <header class="fixed top-0 w-full z-50 glass border-b border-slate-200">
+        <nav class="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
+            <span class="font-bold text-xl tracking-tight text-blue-600">MS.</span>
+            <div class="hidden md:flex space-x-8 font-medium text-sm text-slate-600">
+                <a href="#home" class="hover:text-blue-600 transition-colors">Beranda</a>
+                <a href="#about" class="hover:text-blue-600 transition-colors">Tentang</a>
+                <a href="#experience" class="hover:text-blue-600 transition-colors">Pengalaman</a>
+                <a href="#education" class="hover:text-blue-600 transition-colors">Pendidikan</a>
+                <a href="#skills" class="hover:text-blue-600 transition-colors">Keahlian</a>
+            </div>
+            <!-- Tombol Kontak ke WhatsApp -->
+            <a href="https://wa.me/6285770922875?text=Halo%20Sulhanudin,%20saya%20melihat%20portofolio%20Anda%20dan%20ingin%20berdiskusi." target="_blank" class="bg-blue-600 text-white px-5 py-2 rounded-full text-sm font-semibold hover:bg-blue-700 hover:scale-105 transition-all shadow-md shadow-blue-200 flex items-center gap-2">
+                <i class="fab fa-whatsapp"></i> Kontak Saya
+            </a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="pt-32 pb-20 px-6 overflow-hidden">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center gap-12">
+            <div class="flex-1 text-center md:text-left" data-aos="fade-right" data-aos-duration="1000">
+                <h1 class="text-4xl md:text-6xl font-extrabold text-slate-900 mb-6 leading-tight">
+                    Halo, Saya <span class="text-blue-600">Muhammad Sulhanudin</span>
+                </h1>
+                <p class="text-xl text-slate-600 mb-8 max-w-2xl mx-auto md:mx-0">
+                    Mahasiswa Teknologi Rekayasa Multimedia yang berfokus pada <span class="font-semibold text-slate-800">Frontend Development</span>, <span class="font-semibold text-slate-800">Backend Laravel</span>, <span class="font-semibold text-slate-800">Data Science</span> dan <span class="font-semibold text-slate-800">MS. Office</span>.
+                </p>
+                <div class="flex flex-wrap justify-center md:justify-start gap-4">
+                    <!-- GitHub Link dengan Animasi Hover -->
+                    <a href="https://github.com/234Sulhan" target="_blank" class="flex items-center gap-2 bg-slate-900 text-white px-6 py-3 rounded-xl hover:bg-slate-800 hover:-translate-y-1 transition-all shadow-lg shadow-slate-200">
+                        <i class="fab fa-github"></i> GitHub
+                    </a>
+                    <a href="https://linkedin.com/in/muhammad-sulhanudin-291765331/" target="_blank" class="flex items-center gap-2 bg-blue-700 text-white px-6 py-3 rounded-xl hover:bg-blue-800 hover:-translate-y-1 transition-all shadow-lg shadow-blue-200">
+                        <i class="fab fa-linkedin"></i> LinkedIn
+                    </a>
+                    <a href="https://wa.me/6285770922875" target="_blank" class="flex items-center gap-2 border border-slate-300 bg-white px-6 py-3 rounded-xl hover:bg-slate-50 hover:-translate-y-1 transition-all">
+                        <i class="fab fa-whatsapp text-green-600"></i> WhatsApp
+                    </a>
+                </div>
+            </div>
+            <!-- Bagian Foto Profil dengan Animasi Floating -->
+            <div class="w-64 h-64 md:w-80 md:h-80 bg-blue-100 rounded-3xl overflow-hidden relative shadow-2xl flex items-center justify-center floating-img" data-aos="fade-left" data-aos-duration="1000">
+                <img src="images/Aa.jpg" alt="Foto Muhammad Sulhanudin" class="w-full h-full object-cover" onerror="this.parentElement.innerHTML='<i class=\'fas fa-user-circle text-9xl text-blue-300\'></i>'">
+            </div>
+        </div>
+    </section>
+
+    <!-- Tentang Saya -->
+    <section id="about" class="py-20 bg-white px-6">
+        <div class="max-w-4xl mx-auto text-center" data-aos="fade-up" data-aos-duration="800">
+            <h2 class="text-3xl font-bold mb-10 inline-block border-b-4 border-blue-600 pb-2">Tentang Saya</h2>
+            <p class="text-lg text-slate-600 leading-relaxed text-justify md:text-center">
+                Saya adalah mahasiswa semester akhir di Politeknik Digital Boash Indonesia (PDBI). Saya memiliki keahlian dalam pengembangan frontend menggunakan HTML dan CSS juga javascript, serta pengembangan backend dengan PHP dan framework Laravel. Selain pengembangan web, saya juga terampil dalam data science (analisis data media sosial/e-commerce) dan desain grafis menggunakan Adobe Creative Suite serta Canva, untuk Microsoft Office saya menguasai Word, Excel, dan PowerPoint.
+            </p>
+        </div>
+    </section>
+
+    <!-- Keahlian (Skills) -->
+    <section id="skills" class="py-20 px-6 bg-slate-50">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-3xl font-bold mb-12 text-center" data-aos="fade-up">Keahlian Teknis</h2>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+                <!-- Web Dev -->
+                <div class="skill-card bg-white p-6 rounded-2xl shadow-sm border border-slate-100 flex flex-col items-center text-center" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="w-12 h-12 bg-blue-100 text-blue-600 rounded-lg flex items-center justify-center mb-4 text-xl">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3 class="font-bold mb-2">Frontend</h3>
+                    <p class="text-xs text-slate-500">HTML, CSS, JavaScript</p>
+                </div>
+                <!-- Backend -->
+                <div class="skill-card bg-white p-6 rounded-2xl shadow-sm border border-slate-100 flex flex-col items-center text-center" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="w-12 h-12 bg-green-100 text-green-600 rounded-lg flex items-center justify-center mb-4 text-xl">
+                        <i class="fas fa-server"></i>
+                    </div>
+                    <h3 class="font-bold mb-2">Backend</h3>
+                    <p class="text-xs text-slate-500">PHP, Laravel, Python</p>
+                </div>
+                <!-- Data Science -->
+                <div class="skill-card bg-white p-6 rounded-2xl shadow-sm border border-slate-100 flex flex-col items-center text-center" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="w-12 h-12 bg-purple-100 text-purple-600 rounded-lg flex items-center justify-center mb-4 text-xl">
+                        <i class="fas fa-database"></i>
+                    </div>
+                    <h3 class="font-bold mb-2">Data Science</h3>
+                    <p class="text-xs text-slate-500">Naive Bayes, Python Analysis</p>
+                </div>
+                <!-- Design -->
+                <div class="skill-card bg-white p-6 rounded-2xl shadow-sm border border-slate-100 flex flex-col items-center text-center" data-aos="zoom-in" data-aos-delay="400">
+                    <div class="w-12 h-12 bg-orange-100 text-orange-600 rounded-lg flex items-center justify-center mb-4 text-xl">
+                        <i class="fas fa-paint-brush"></i>
+                    </div>
+                    <h3 class="font-bold mb-2">Design</h3>
+                    <p class="text-xs text-slate-500">Photoshop, Illustrator, Canva</p>
+                </div>
+                <!-- MS. Office (Elemen Baru) -->
+                <div class="skill-card bg-white p-6 rounded-2xl shadow-sm border border-slate-100 flex flex-col items-center text-center" data-aos="zoom-in" data-aos-delay="500">
+                    <div class="w-12 h-12 bg-red-100 text-red-600 rounded-lg flex items-center justify-center mb-4 text-xl">
+                        <i class="fas fa-file-excel"></i>
+                    </div>
+                    <h3 class="font-bold mb-2 text-sm md:text-base">MS. Office</h3>
+                    <p class="text-xs text-slate-500">Word, Excel, PPT</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pengalaman Kerja & Organisasi -->
+    <section id="experience" class="py-20 bg-white px-6">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-3xl font-bold mb-12 text-center" data-aos="fade-up">Pengalaman & Organisasi</h2>
+            
+            <div class="grid md:grid-cols-2 gap-12">
+                <!-- Karir -->
+                <div data-aos="fade-right">
+                    <h3 class="text-xl font-bold mb-6 flex items-center gap-2">
+                        <i class="fas fa-briefcase text-blue-600"></i> Kerja & Karir
+                    </h3>
+                    <div class="space-y-8 border-l-2 border-slate-200 ml-3">
+                        <div class="relative pl-8">
+                            <div class="absolute w-4 h-4 bg-blue-600 rounded-full -left-[9px] top-1 border-4 border-white"></div>
+                            <h4 class="font-bold">Asisten Dosen</h4>
+                            <p class="text-sm text-blue-600 font-medium">Boash Politeknik, Bogor | 2022 - 2024</p>
+                            <ul class="text-sm text-slate-600 mt-2 list-disc list-inside">
+                                <li>Mengevaluasi tugas kuliah mahasiswa.</li>
+                                <li>Membimbing materi di laboratorium.</li>
+                            </ul>
+                        </div>
+                        <div class="relative pl-8">
+                            <div class="absolute w-4 h-4 bg-slate-300 rounded-full -left-[9px] top-1 border-4 border-white"></div>
+                            <h4 class="font-bold">Teknisi</h4>
+                            <p class="text-sm text-blue-600 font-medium">RaosTech</p>
+                            <p class="text-sm text-slate-600 mt-1">Menganalisa kerusakan hardware & membangun website promosi Raostech.</p>
+                        </div>
+                        <div class="relative pl-8">
+                            <div class="absolute w-4 h-4 bg-slate-300 rounded-full -left-[9px] top-1 border-4 border-white"></div>
+                            <h4 class="font-bold">Montir</h4>
+                            <p class="text-sm text-blue-600 font-medium">CV. Suzuki Mobil | 2020</p>
+                            <p class="text-sm text-slate-600 mt-1">Membantu perawatan berkala mobil customer.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Organisasi -->
+                <div data-aos="fade-left">
+                    <h3 class="text-xl font-bold mb-6 flex items-center gap-2">
+                        <i class="fas fa-users text-blue-600"></i> Organisasi
+                    </h3>
+                    <div class="space-y-8 border-l-2 border-slate-200 ml-3">
+                        <div class="relative pl-8">
+                            <div class="absolute w-4 h-4 bg-blue-600 rounded-full -left-[9px] top-1 border-4 border-white"></div>
+                            <h4 class="font-bold">Ketua Umum</h4>
+                            <p class="text-sm text-blue-600 font-medium">Ikatan Remaja Masjid Boash Politeknik</p>
+                            <p class="text-sm text-slate-600 mt-1">Memimpin koordinasi dengan stakeholder dan mengelola jaringan kerja eksternal.</p>
+                        </div>
+                        <div class="relative pl-8">
+                            <div class="absolute w-4 h-4 bg-slate-300 rounded-full -left-[9px] top-1 border-4 border-white"></div>
+                            <h4 class="font-bold">Humas (Badan Eksekutif Mahasiswa)</h4>
+                            <p class="text-sm text-blue-600 font-medium">BEM PDBI | 2023 - 2024</p>
+                            <p class="text-sm text-slate-600 mt-1">Menjalin kerjasama dengan stakeholder dan pemateri eksternal.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pendidikan & Sertifikat -->
+    <section id="education" class="py-20 bg-slate-900 text-white px-6">
+        <div class="max-w-6xl mx-auto">
+            <div class="grid md:grid-cols-2 gap-16">
+                <div data-aos="fade-up">
+                    <h2 class="text-3xl font-bold mb-10">Pendidikan</h2>
+                    <div class="space-y-6">
+                        <div>
+                            <p class="text-blue-400 font-bold">2022 - 2024</p>
+                            <h4 class="text-xl font-bold">Teknologi Rekayasa Multimedia</h4>
+                            <p class="text-slate-400">Politeknik Digital Boash Indonesia</p>
+                        </div>
+                        <div>
+                            <p class="text-blue-400 font-bold">2019 - 2022</p>
+                            <h4 class="text-xl font-bold">Teknik Kendaraan Ringan</h4>
+                            <p class="text-slate-400">SMK Taruna Terpadu 1, Bogor</p>
+                        </div>
+                    </div>
+                </div>
+                <div data-aos="fade-up" data-aos-delay="200">
+                    <h2 class="text-3xl font-bold mb-10">Sertifikat</h2>
+                    <div class="grid gap-4">
+                        <div class="bg-slate-800 p-4 rounded-xl border border-slate-700 hover:border-blue-500 transition-colors">
+                            <h5 class="font-bold">Basic Python untuk Data & Sains</h5>
+                            <p class="text-sm text-slate-400">Megatech Academy | 2024</p>
+                        </div>
+                        <div class="bg-slate-800 p-4 rounded-xl border border-slate-700 hover:border-blue-500 transition-colors">
+                            <h5 class="font-bold">Innovation System (Health Kalthon 2.0)</h5>
+                            <p class="text-sm text-slate-400">BPJS | 2023</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 px-6 border-t border-slate-200">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
+            <div data-aos="fade-right">
+                <span class="text-2xl font-bold text-blue-600">MS.</span>
+                <p class="text-sm text-slate-500 mt-1">© 2024 Muhammad Sulhanudin. All rights reserved.</p>
+            </div>
+            <div class="flex gap-6 text-xl text-slate-400" data-aos="fade-left">
+                <a href="URL_GITHUB_ANDA" class="hover:text-slate-900 transition-colors" target="_blank"><i class="fab fa-github"></i></a>
+                <a href="https://linkedin.com/in/muhammad-sulhanudin-291765331/" class="hover:text-blue-600 transition-colors" target="_blank"><i class="fab fa-linkedin"></i></a>
+                <a href="https://wa.me/6285770922875" class="hover:text-green-500 transition-colors" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                <a href="mailto:sulhanudin340@gmail.com" class="hover:text-blue-600 transition-colors"><i class="fas fa-envelope"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- AOS Script -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            once: false, // Animasi berjalan setiap kali scroll (bisa diubah ke true agar cuma sekali)
+            mirror: true
+        });
+    </script>
+</body>
+</html>
